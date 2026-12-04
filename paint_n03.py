@@ -597,7 +597,7 @@ def draw_map(d, x, y, w, h):
 
 # ---------------------------------------------------------------- data
 # From ~/workspace/news-image-20261203/dev/n03-research-2026-12-04.md
-# (tier-1 only, 13 pictured + 20 also-on = 33 stories, 10 regions).
+# (tier-1 only, 13 pictured + 25 also-on = 38 stories, 12 regions).
 # Story tuple: (kick, headline, body, why, tag, source, stat_chip_text)
 # Length discipline (enforced by --check): lead headline <=52 chars,
 # lead body <=96, lead why <=90; small headline <=48, small body <=64;
@@ -683,6 +683,11 @@ ALSO_ON = [
     ("Big Tech backs post-quantum call", "BBC"),
     ("Russian petrol output fell 24%", "REUTERS"),
     ("Germany summons envoy", "REUTERS"),
+    ("Europa Clipper flies by Earth", "NASA"),
+    ("Brazil promulgates security amendment", "UPI"),
+    ("UNICEF appeals as DRC civilians flee", "UNICEF"),
+    ("EU tightens visas for Russians", "REUTERS"),
+    ("M5.3 quake off Mackay, Qld", "GEOSCIENCE AU"),
 ]
 # stats: (big_number, caption)
 STATS = [
@@ -704,18 +709,20 @@ TIMELINE = [
     ("19:00", "Nvidia chief testifies to US Senate"),
     ("21:15", "González lands in Caracas (01:15 UTC 4 Dec)"),
 ]
-# regions: (name, count, colour) — 33 stories, 10 regions
+# regions: (name, count, colour) — 38 stories, 12 regions
 REGIONS = [
-    ("EUROPE", 8, RED),
+    ("EUROPE", 9, RED),
     ("MIDDLE EAST", 8, (138, 109, 27)),
     ("NORTH AMERICA", 7, (31, 78, 156)),
-    ("AFRICA", 4, (122, 74, 18)),
+    ("AFRICA", 5, (122, 74, 18)),
     ("GLOBAL", 3, (46, 125, 50)),
     ("SOUTH ASIA", 2, (194, 94, 0)),
     ("EAST ASIA", 2, (15, 118, 110)),
     ("SOUTH AMERICA", 1, (106, 63, 181)),
-    ("OCEANIA", 1, (47, 125, 79)),
+    ("OCEANIA", 2, (47, 125, 79)),
     ("CARIBBEAN", 1, (69, 90, 100)),
+    ("LATIN AMERICA", 1, (150, 60, 120)),
+    ("SPACE", 1, (90, 90, 90)),
 ]
 # (lon, lat, label) — one pin per pictured story, in story order.
 PINS = [
@@ -860,7 +867,7 @@ def render():
     aw = 508
     d.text((ax, by + 4), "ALSO ON — THURSDAY 3 DECEMBER", font=tf2, fill=INK)
     d.text((ax + aw - 110, by + 4), f"{n_also} MORE STORIES", font=F(SANS, 10), fill=GREY)
-    af = F(SANS, 11)
+    af = F(SANS, 10)
     sf = F(SANS, 10)
     cols = 2
     rows = (n_also + cols - 1) // cols
@@ -869,7 +876,7 @@ def render():
         col = i // rows
         row = i % rows
         ix = ax + col * colw2
-        iy = by + 22 + row * 12
+        iy = by + 20 + row * 10
         d.rectangle([ix, iy + 3, ix + 6, iy + 8], fill=RED)
         full = f"{item} · {src}"
         if tw(full, af) > colw2 - 12:

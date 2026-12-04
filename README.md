@@ -13,8 +13,8 @@ for make.fun's `news-image-20261203` bounty ($100, top 50 paid).
   illustration (the n28 final analysis showed this is the decisive gap:
   winners draw the day, we wrote it; rank 1–5 in n28 each had 13–14
   drawn scenes, we had 1).
-- **33 stories / 10 regions** — 13 pictured (3 large + 10 small) +
-  20 ALSO ON items, verified against tier-1 / wire sources.
+- **38 stories / 12 regions** — 13 pictured (3 large + 10 small) +
+  25 ALSO ON items, verified against tier-1 / wire sources.
 - **UTC timeline strip**, **WHERE IT HAPPENED** map (13 numbered pins),
   status chips + source lines on every card, **DATE CHECK** box naming
   what was left out.
