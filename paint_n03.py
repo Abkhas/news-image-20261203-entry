@@ -687,7 +687,7 @@ ALSO_ON = [
 # stats: (big_number, caption)
 STATS = [
     ("4", "killed in Kyiv mall strike; 33 in 3 days"),
-    ("−13%", "Bitcoin falls to ~$50,700"),
+    ("−13%", "Bitcoin falls to $50,700"),
     ("3,915", "Nepal missing declared dead; toll 5,366"),
     ("+2.05°C", "November heat past 2°C, first month ever"),
     ("177–65", "Rajya Sabha backs India seat bill; 850 seats"),
